@@ -2,31 +2,30 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>Video Saya</title>
-  <meta name="description" content="Tonton video saya di sini.">
-
-  <meta name="twitter:card" content="player">
-  <meta name="twitter:title" content="Video Saya">
-  <meta name="twitter:description" content="Tonton video saya.">
-  <meta name="twitter:image" content="https://USERNAME.github.io/thumbnail.jpg">
-  <meta name="twitter:player" content="https://USERNAME.github.io/player.html">
-  <meta name="twitter:player:width" content="1280">
-  <meta name="twitter:player:height" content="720">
-  <meta name="twitter:player:stream" content="https://USERNAME.github.io/video.mp4">
-  <meta name="twitter:player:stream:content_type" content="video/mp4">
-
-  <meta property="og:title" content="Video Saya">
-  <meta property="og:description" content="Tonton video saya.">
-  <meta property="og:image" content="https://USERNAME.github.io/thumbnail.jpg">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Saya</title>
+<style>
+body {
+  margin: 0;
+  background: #111;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+}
+video {
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+}
+</style>
 </head>
 <body>
-  <h1>Video Saya</h1>
-  <p>Selamat menonton!</p>
-  <video controls width="100%">
-    <source src="video.mp4" type="video/mp4">
-  </video>
+<h2>Video Saya</h2>
+<video controls playsinline preload="metadata"
+poster="thumbnail.jpg">
+<source src="video.mp4" type="video/mp4">
+Browser tidak mendukung video.
+</video>
 </body>
 </html>
