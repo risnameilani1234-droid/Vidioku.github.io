@@ -4,31 +4,41 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Video Saya</title>
-<meta name="description" content="Tonton video saya">
 
-<meta name="twitter:card" content="player">
+<title>Video Saya - Tonton Sekarang</title>
+
+<meta name="description" content="Tonton video menarik saya di sini.">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@risnameila48253">
 <meta name="twitter:title" content="Video Saya">
-<meta name="twitter:description" content="Tonton video saya">
-<meta name="twitter:site" content="@GANTI_DENGAN_USERNAME_X">
+<meta name="twitter:description" content="Klik untuk menonton video lengkap.">
 <meta name="twitter:image" content="https://risnameilani1234-droid.github.io/Vidioku.github.io/thumbnail.jpg">
-<meta name="twitter:player" content="https://risnameilani1234-droid.github.io/Vidioku.github.io/player.html">
-<meta name="twitter:player:width" content="1280">
-<meta name="twitter:player:height" content="720">
-<meta name="twitter:player:stream" content="https://risnameilani1234-droid.github.io/Vidioku.github.io/video.mp4">
-<meta name="twitter:player:stream:content_type" content="video/mp4">
 
+<meta property="og:type" content="website">
 <meta property="og:title" content="Video Saya">
-<meta property="og:description" content="Tonton video saya">
+<meta property="og:description" content="Klik untuk menonton video lengkap.">
 <meta property="og:image" content="https://risnameilani1234-droid.github.io/Vidioku.github.io/thumbnail.jpg">
-<meta property="og:url" content="https://risnameilani1234-droid.github.io/Vidioku.github.io/">
+<meta property="og:url" content="https://goeco.mobi/mlSuEOeR>
 
 </head>
-<body style="font-family:Arial;text-align:center;background:#111;color:white">
+
+<body style="background:#111;color:white;text-align:center;font-family:Arial;padding:20px">
+
 <h2>Video Saya</h2>
+
 <a href="player.html">
-<img src="thumbnail.jpg" alt="Sampul video" style="width:100%;max-width:700px">
+<img src="thumbnail.jpg"
+alt="Thumbnail video"
+style="width:100%;max-width:800px;border-radius:12px">
 </a>
-<p><a href="player.html" style="color:white">▶ PUTAR VIDEO</a></p>
+
+<p>Klik gambar untuk menonton video.</p>
+
+<a href="player.html"
+style="background:#ff5500;color:white;padding:14px 25px;border-radius:8px;text-decoration:none">
+▶ TONTON VIDEO
+</a>
+
 </body>
 </html>
